@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#fffaf0" />
+    <meta name="description" content="泛式放映会非官方粉丝站。按日期找回直播间看过的电影和动画，查阅下次放映日程，逛逛泛团二创画廊。" />
+    <link rel="icon" href="https://cdn.jsdelivr.net/gh/hoangmaituan882-hue/fanshi@main/public/avatar.webp" />
+    <link rel="preload" href="https://cdn.jsdelivr.net/gh/hoangmaituan882-hue/fanshi@main/public/channel-1.webp" media="(width > 505px)" as="image" fetchpriority="high" />
+    <link rel="preload" href="https://cdn.jsdelivr.net/gh/hoangmaituan882-hue/fanshi@main/public/channel-1-portrait.webp" media="(width <= 505px)" as="image" fetchpriority="high" />
+    <link rel="preload" href="https://cdn.jsdelivr.net/gh/hoangmaituan882-hue/fanshi@main/public/fonts/Hero.ttf" as="font" type="font/ttf" crossorigin />
+    <title>泛式放映会 · Sunday Cinema</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <canvas class="sakuga-fx" aria-hidden="true"></canvas>
+    <script defer src="https://cdn.jsdelivr.net/gh/hoangmaituan882-hue/fanshi@main/public/vendor/sakuga/core.js"></script>
+    <noscript>浏览放映会需要开启 JavaScript。也可以直接前往<a href="https://www.bilibili.com/opus/1023376361730867204">录播导航</a>。</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
